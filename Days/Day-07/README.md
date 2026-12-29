@@ -3,7 +3,7 @@
 
 ## Challenge Overview
 
-Documentation for Day 01 is currently being prepared.
+Documentation for Day 07 is currently being prepared.
 
 ## Learning Objectives
 
